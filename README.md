@@ -1,7 +1,7 @@
 # my-agent · World Unfiltered 뉴스 캡션 에이전트 🌍
 
 인스타그램 카드뉴스 계정 **World Unfiltered**(@world__unfiltered_)의 운영을 돕는 Claude Code 에이전트예요.
-미국인이 처음 들어보는 **세계의 독특하고 자극적인 뉴스**를 찾아 **주제 4개를 고르고**, 바로 붙여 넣을 수 있는 **영어 인스타 캡션 4개**를 만들어요.
+미국인이 좋아할 **외국의 독특하고 자극적인 뉴스**(한국 뉴스 제외)를 찾아 **주제 4개를 고르고**, 바로 붙여 넣을 수 있는 **영어 인스타 캡션 4개**를 만들어요.
 
 > 계정 한 줄 소개: *The world news your feed won't show you* 👀
 
@@ -12,10 +12,19 @@
 1. **뉴스 찾기**: `/ego`(ego-browser)로 아래 4곳을 직접 열어 최근 뉴스를 모아요.
    - Reddit: r/worldnews, r/nottheonion, r/UpliftingNews, r/interestingasfuck 등
    - Google News: World 섹션
-   - Reuters: World / Oddly Enough
+   - Reuters: World
    - BBC: World
-2. **주제 4개 고르기**: 후보를 점수로 매겨 **분야가 서로 다른 4개**를 골라요. (미스터리, 동물·자연, 과학·건강, 황당 사건 등)
-3. **사실 확인**: 각 주제를 **믿을 만한 언론사 2곳 이상**에서 확인해요. Reddit은 화제성만 보고 출처로 쓰지 않아요.
+2. **주제 4개 고르기**: 미국에서 인기 있는 인스타 계정 3곳을 참고한 **주제 유형 4가지에서 하나씩** 골라요.
+
+   | 유형 | 참고 계정 |
+   |---|---|
+   | 🕵️ 오싹·미스터리 | creepy.fact |
+   | 🌍 세계 비교·놀라운 사실 | ultimatefactsmedia |
+   | 🔥 바이럴·엔터·동물 | pubity |
+   | 🤯 황당·반전 사건 | 세 계정 공통 |
+
+   뉴스는 모두 **영어판·미국판** 사이트에서 찾고, 한국 언론사와 한국에서 일어난 일은 빼요.
+3. **사실 확인**: 각 주제를 **독립된 언론사 2곳 이상**에서 확인해요. 통신사 기사를 옮겨 실은 건 1곳으로 쳐요. Reddit은 화제성만 보고 출처로 쓰지 않아요.
 4. **캡션 4개 쓰기**: 호기심이 생기고 끝까지 읽고 싶은 영어 캡션을 이모지와 함께 써요.
 5. **파일로 저장**: `output/YYYY-MM-DD/captions.md`에 주제, 출처 링크, 캡션, 해시태그, 카드 제목 아이디어를 함께 저장해요.
 
@@ -45,7 +54,7 @@
 
 ```
 ## 1. Mystery drones over a U.S. air base
-- 분야: 미스터리 · 군사
+- 유형: 🕵️ 오싹·미스터리 · 나라: 영국
 - 출처: The Guardian, Financial Times (링크)
 - 카드 제목 후보: MYSTERY DRONES SWARMED A U.S. BASE… AND VANISHED
 
