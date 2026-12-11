@@ -9,12 +9,12 @@
 
 ## 무엇을 해주나요?
 
-1. **뉴스 찾기**: `/ego`(ego-browser)로 아래 4곳을 직접 열어 최근 뉴스를 모아요.
+1. **뉴스 찾기**: `/ego`(ego-browser)로 **아래 4곳에서만** 주제를 찾아요.
    - Reddit: r/worldnews, r/nottheonion, r/UpliftingNews, r/interestingasfuck 등
    - Google News: World 섹션
    - Reuters: World
    - BBC: World
-2. **주제 4개 고르기**: 미국에서 인기 있는 인스타 계정 3곳을 참고한 **주제 유형 4가지에서 하나씩** 골라요.
+2. **주제 4개 고르기**: 모은 후보를 **주제 유형 4가지**로 나눠 하나씩 골라요. 유형은 미국에서 인기 있는 인스타 계정 3곳을 참고해 만들었어요. 이 계정들에서 주제를 가져오지는 않아요.
 
    | 유형 | 참고 계정 |
    |---|---|
@@ -27,6 +27,7 @@
 3. **사실 확인**: 각 주제를 **독립된 언론사 2곳 이상**에서 확인해요. 통신사 기사를 옮겨 실은 건 1곳으로 쳐요. Reddit은 화제성만 보고 출처로 쓰지 않아요.
 4. **캡션 4개 쓰기**: 호기심이 생기고 끝까지 읽고 싶은 영어 캡션을 이모지와 함께 써요.
 5. **파일로 저장**: `output/YYYY-MM-DD/captions.md`에 주제, 출처 링크, 캡션, 해시태그, 카드 제목 아이디어를 함께 저장해요.
+6. **🌐 번역 보기 버튼**: 캡션마다 버튼이 붙어 있어요. GitHub나 미리보기에서 누르면 **한국어 번역과 영어 원문이 함께** 펼쳐져요.
 
 ## 사용법
 
@@ -65,7 +66,35 @@ Imagine you're one of 7,000 people working at RAF Lakenheath ...
 (이하 본문)
 
 #worldunfiltered #worldnews #mysterydrones #ufo #uknews
+
+<details>
+<summary>🌐 번역 보기 (한국어 · English)</summary>
+
+🇰🇷 한국어
+정체불명의 드론 떼가 미군 기지 상공에 나타났는데… 아무도 잡지 못했어요 👀🚨
+(이하 번역)
+
+🇺🇸 English
+Mystery drones swarmed a U.S. air base... and nobody caught them 👀🚨
+(이하 원문)
+
+</details>
 ```
+
+GitHub에서는 아래처럼 보여요. 직접 눌러 보세요 👇
+
+<details>
+<summary>🌐 번역 보기 (한국어 · English)</summary>
+
+**🇰🇷 한국어**
+
+정체불명의 드론 떼가 미군 기지 상공에 나타났는데… 아무도 잡지 못했어요 👀🚨
+
+**🇺🇸 English**
+
+Mystery drones swarmed a U.S. air base... and nobody caught them 👀🚨
+
+</details>
 
 ## 캡션 스타일 한눈에 보기
 
