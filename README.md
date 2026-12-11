@@ -21,16 +21,20 @@
 
 ## 사용법
 
-이 폴더에서 Claude Code를 열고 이렇게 말하면 돼요.
+이 폴더에서 Claude Code를 열고 **`/news`**를 입력하면 돼요.
 
 ```
-오늘 뉴스 4개 찾아서 캡션 만들어줘
+/news
 ```
 
-다른 요청 예시:
+`/news`는 **world-unfiltered** 에이전트를 실행해요. 에이전트가 뉴스를 찾고, 캡션을 쓰고, 파일로 저장한 뒤 결과를 확인해서 알려 줘요.
+말로 요청해도 돼요: `오늘 뉴스 4개 찾아서 캡션 만들어줘`
+
+요청을 덧붙이는 예시:
 
 ```
-미스터리 쪽으로만 4개 골라줘
+/news 미스터리 쪽으로만 4개 골라줘
+/news 동물 이야기 2개 넣어줘
 캡션 2번을 더 짧게 바꿔줘
 이번 주에 이미 쓴 주제는 빼고 찾아줘
 ```
@@ -75,6 +79,11 @@ Imagine you're one of 7,000 people working at RAF Lakenheath ...
 my-agent/
 ├── README.md      ← 이 파일 (사람이 읽는 설명)
 ├── CLAUDE.md      ← 에이전트가 따르는 작업 규칙
+├── .claude/
+│   ├── agents/
+│   │   └── world-unfiltered.md   ← 뉴스 에디터 에이전트
+│   └── skills/
+│       └── news/SKILL.md         ← /news 명령
 └── output/        ← 날짜별 결과물 (실행하면 생겨요)
     └── YYYY-MM-DD/
         └── captions.md
